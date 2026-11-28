@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A site with a form to make a review about any product">
+    <meta name="author" content="Daniel Forero">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/form-style.css">
+
+
+    <script src="scripts/getdates.js" defer></script>
+    <title>Product Review</title>
+</head>
+
+
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+
+
+    </header>
+
+    <main>
+        <form method="get" action="review.html" class="form">
+            <fieldset>
+                <label for="pname">Product Name*</label>
+                <select name="product" id="pname" required>
+                    <option value="none" disabled selected>Select a Product..</option>
+                </select>
+
+
+                <label for="rating">Overall Rating*</label>
+                <label><input type="radio" name="rating" id="rating" value="Really bad" required>⭐</label>
+                <label><input type="radio" name="rating" id="rating" value="Bad" required>⭐⭐</label>
+                <label><input type="radio" name="rating" id="rating" value="Neither good nor bad" required>⭐⭐⭐</label>
+                <label><input type="radio" name="rating" id="rating" value="Good" required>⭐⭐⭐⭐</label>
+                <label><input type="radio" name="rating" id="rating" value="Really good" required>⭐⭐⭐⭐⭐</label>
+
+
+                <label for="idate">Date of Installation*</label>
+                <input type="date" name="instalationDate" id="idate" required>
+            </fieldset>
+            <fieldset>
+                <div>Wich feature did you find useful in the product (Check all that apply)</div>
+
+                <label><input type="checkbox" name="features" id="durability" value="durability"> Durability</label>
+                <label><input type="checkbox" name="features" id="use" value="use"> Ease of Use</label>
+                <label><input type="checkbox" name="features" id="performance" value="performance"> Performance</label>
+                <label><input type="checkbox" name="features" id="design" value="design"> Design</label>
+            
+                <label for="textReview" class="wr">Written Review (Optional)</label>
+                <textarea name="userReview" id="textReview"></textarea>
+
+                <label>User Name (Optional)</label>
+                <input type="text" name="user" id="usern">
+            </fieldset>
+            <input type="submit" value="Send my review">
+
+        </form>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> ☀️ Daniel Forero ☀️ Bogotá, Colombia </p>
+        <p id="lastModified"> Last Modified: <span id="modifiedDate"></span></p>
+    </footer>
+
+
+
+</body>
+
+</html>
