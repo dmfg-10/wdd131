@@ -29,6 +29,14 @@ main {
     min-height: 20rem;
 }
 
+main p{
+    border: 2px solid black;
+    border-radius: 6px;
+    font-size: 1.8rem;
+    margin: 1rem;
+    padding: 1rem;
+}
+
 .form fieldset {
     margin: 2rem 0;
     display: grid;
