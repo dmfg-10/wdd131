@@ -1,3 +1,4 @@
+
 const products = [
   {
     id: "fc-1888",
@@ -25,3 +26,14 @@ const products = [
     averagerating: 5.0
   }
 ];
+
+const productSelect = document.querySelector("#pname");
+
+products.forEach((product) => {
+  const option = document.createElement("option");
+
+  option.value = product.id;
+  option.textContent = product.name;
+
+  productSelect.appendChild(option);
+});
