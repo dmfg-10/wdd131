@@ -164,7 +164,7 @@ main {
     width: 320px;
     max-width: 100%;
     height: fit-content;
-    
+
     padding: 1rem;
     border: 1px solid #333;
     border-radius: var(--border-radius);
@@ -249,7 +249,7 @@ main {
 /*-------CONfRIMATION CLASS----------*/
 
 
-.confirmation{
+.confirmation {
     display: grid;
     grid-template-columns: 1fr;
     flex-direction: column;
@@ -265,9 +265,9 @@ main {
     border: solid var(--accent-color) 2px;
     color: var(--primary-text-color);
 }
-    
-.confirmation button{
-    
+
+.confirmation button {
+
     padding: 0.9rem;
 
     border: 1px solid var(--sage-color);
@@ -281,7 +281,7 @@ main {
     align-self: center;
     justify-self: center;
     width: 250px;
-    margin-top: 1rem;   
+    margin-top: 1rem;
 }
 
 /* ---------- FOOTER ---------- */

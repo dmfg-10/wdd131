@@ -1,4 +1,3 @@
-
 /* ========================================
    ORDER PAGE
 ======================================== */
@@ -185,7 +184,7 @@
 
 /* Keyboard accessibility */
 
-.rating-options input:focus-visible + label {
+.rating-options input:focus-visible+label {
     outline: 2px solid var(--accent-color);
     outline-offset: 3px;
     border-radius: 3px;
