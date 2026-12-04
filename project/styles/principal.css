@@ -123,7 +123,7 @@ nav {
 
 .navigation li:hover {
     background-color: var(--accent-color);
-   
+
 }
 
 .navigation a {
@@ -138,8 +138,9 @@ nav {
 .navigation a:hover {
     text-decoration: underline;
     text-decoration-thickness: 2px;
-     color: var(--background-color) ;
+    color: var(--background-color);
 }
+
 /* ---------- MAIN ---------- */
 
 main {
@@ -163,7 +164,7 @@ main {
     width: 320px;
     max-width: 100%;
     height: fit-content;
-
+    
     padding: 1rem;
     border: 1px solid #333;
     border-radius: var(--border-radius);
@@ -172,6 +173,7 @@ main {
 /* Left card */
 
 .card.info {
+    border: solid var(--accent-color) 2px;
     justify-self: center;
     align-self: center;
     background-color: var(--secondary-color);
@@ -181,6 +183,7 @@ main {
 
 .card.data {
     justify-self: center;
+    border: solid var(--accent-color) 2px;
     align-self: center;
     background-color: var(--secondary-color);
 }
@@ -202,6 +205,83 @@ main {
     font-weight: 700;
     font-size: 1.3rem;
     overflow-wrap: break-word;
+}
+
+
+/* ----------CHEF CLASS---------- */
+
+.employee {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin: 2rem;
+    font-size: 1.5rem;
+    border-radius: var(--border-radius);
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    grid-column: 1 / -1;
+    border: solid var(--accent-color) 2px;
+
+}
+
+.employee img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+
+}
+
+.employee p {
+    text-align: center;
+    font-size: 1.25rem;
+    margin: 3rem;
+    color: var(--primary-text-color);
+}
+
+
+
+
+/*-------CONfRIMATION CLASS----------*/
+
+
+.confirmation{
+    display: grid;
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin: 2rem;
+    font-size: 1.5rem;
+    border-radius: var(--border-radius);
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    grid-column: 1 / -1;
+    border: solid var(--accent-color) 2px;
+    color: var(--primary-text-color);
+}
+    
+.confirmation button{
+    
+    padding: 0.9rem;
+
+    border: 1px solid var(--sage-color);
+    border-radius: var(--border-radius);
+
+    color: var(--secondary-text-color);
+    background-color: var(--main-color);
+
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    align-self: center;
+    justify-self: center;
+    width: 250px;
+    margin-top: 1rem;   
 }
 
 /* ---------- FOOTER ---------- */
@@ -322,7 +402,7 @@ footer p {
     .navigation li {
         width: 100%;
         flex: none;
-        
+
     }
 
     .navigation a {
@@ -332,8 +412,8 @@ footer p {
         text-align: center;
         padding: 1rem;
         border: solid beige 1.5px;
-        
-        
+
+
     }
 
 
@@ -353,6 +433,29 @@ footer p {
         padding: 1rem;
         gap: 1.5rem;
         box-sizing: border-box;
+    }
+
+    /*-------------employee class----------- */
+
+    .employee {
+        justify-self: center;
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .employee p {
+        text-align: center;
+        font-size: 1.25rem;
+        margin: .5rem;
+        color: var(--primary-text-color);
+    }
+
+    .employee img {
+        width: 200px;
+        height: 200px;
+        align-self: center;
+        justify-self: center;
     }
 
 

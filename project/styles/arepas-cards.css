@@ -1,0 +1,369 @@
+
+/* ========================================
+   ROOT VARIABLES
+======================================== */
+
+:root {
+    --main-color: #7B7E35;
+    --secondary-color: #521631;
+
+    --accent-color: #D9A441;
+    --sage-color: #A6A078;
+
+    --background-color: #29251F;
+    --card-background: #521631;
+
+    --primary-text-color: #FFFFFF;
+    --secondary-text-color: #F4EBDD;
+
+    --border-radius: 8px;
+    --font-family: "Lato", sans-serif;
+}
+
+
+/* ========================================
+   GENERAL LAYOUT
+======================================== */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    font-family: var(--font-family);
+    color: var(--primary-text-color);
+}
+
+
+/* ========================================
+   MAIN TITLE
+======================================== */
+
+main > h1 {
+    font-weight: 700;
+    margin: 1rem;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+
+/* ========================================
+   AREPAS CONTAINER
+======================================== */
+
+.arepas-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 20px 0;
+}
+
+
+/* ========================================
+   INDIVIDUAL CARDS
+======================================== */
+
+.arepas-container section {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+
+    text-align: center;
+    padding: 1.2rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+
+    transition: transform 0.3s ease;
+}
+
+.arepas-container section:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ========================================
+   CARD TITLES
+======================================== */
+
+.arepas-container h2 {
+    color: var(--secondary-text-color);
+    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+}
+
+
+/* ========================================
+   CARD TEXT
+======================================== */
+
+.arepas-container p {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0.4rem 0;
+    line-height: 1.5;
+    color: var(--primary-text-color);
+}
+
+
+/* ========================================
+   CARD IMAGES
+======================================== */
+
+.arepas-container img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+
+    object-fit: cover;
+
+    margin-top: 1rem;
+    border-radius: var(--border-radius);
+}
+
+
+/* ========================================
+   ADD TO CART BUTTON
+======================================== */
+
+.arepas-container button {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+
+    border: none;
+    border-radius: var(--border-radius);
+
+    padding: 0.8rem 1.5rem;
+    margin-top: auto;
+    margin-bottom: 0.5rem;
+
+    font-family: var(--font-family);
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.arepas-container button:hover {
+    background-color: var(--sage-color);
+}
+
+
+/* ========================================
+   SHOPPING CART
+======================================== */
+
+.shopping-cart {
+    background-color: var(--secondary-color);
+    border: 2px solid var(--accent-color);
+
+    border-radius: var(--border-radius);
+
+    max-width: 750px;
+    width: 100%;
+
+    margin: 2rem auto;
+    padding: 1.5rem;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ========================================
+   CART TITLE
+======================================== */
+
+.shopping-cart h2 {
+    color: var(--accent-color);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+
+/* ========================================
+   CART PRODUCT ROW
+======================================== */
+
+#cart-container > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 1rem;
+
+    padding: 0.8rem;
+    border-bottom: 1px solid var(--sage-color);
+}
+
+
+/* ========================================
+   CART PRODUCT INFORMATION
+======================================== */
+
+#cart-container p {
+    flex: 1;
+
+    margin: 0;
+    padding: 0;
+
+    color: var(--primary-text-color);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   REMOVE BUTTON
+======================================== */
+
+#cart-container button {
+    background-color: transparent;
+    color: var(--accent-color);
+
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+
+    padding: 0.5rem 0.8rem;
+
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 0.9rem;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+#cart-container button:hover {
+    background-color: #A3213B;
+    color: white;
+    border-color: #A3213B;
+}
+
+
+/* ========================================
+   CART TOTAL
+======================================== */
+
+.cart-total {
+    text-align: right;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+
+    border-top: 2px solid var(--accent-color);
+}
+
+.cart-total h3 {
+    color: var(--secondary-text-color);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+#cart-total {
+    color: var(--accent-color);
+}
+
+
+/* ========================================
+   BUY BUTTON
+======================================== */
+
+#buy-button {
+    background-color: var(--main-color);
+    color: var(--primary-text-color);
+
+    border: none;
+    border-radius: var(--border-radius);
+
+    padding: 1rem 2.5rem;
+
+    font-family: var(--font-family);
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+#buy-button:hover {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+}
+
+
+/* ========================================
+   TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .arepas-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+    main {
+        padding: 0 0.8rem;
+    }
+
+    .arepas-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .arepas-container section {
+        max-width: 400px;
+        width: 100%;
+
+        box-sizing: border-box;
+        margin: 0 auto;
+    }
+
+    .shopping-cart {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    #cart-container > div {
+        gap: 0.5rem;
+    }
+
+    #cart-container p {
+        font-size: 0.85rem;
+    }
+
+    #cart-container button {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.75rem;
+    }
+
+    .cart-total {
+        text-align: center;
+    }
+
+    #buy-button {
+        width: 100%;
+    }
+
+}
